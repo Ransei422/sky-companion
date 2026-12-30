@@ -115,7 +115,7 @@ Some things to know:
 M31 Andromeda,0.712,41.27,0
 IC59 Gamma Cas,0.962,61.08,1
 ```
-It comes with 250 objects predefined with some illustration pictures of objects (not 100% precise image of the object).
+It comes with 290 objects predefined with some illustration pictures of objects (not 100% precise image of the object).
 
 *To add notes to a target, put a text file in the `info` folder. The filename is the catalog number without the space, so `M42.txt`, `Sh2-155.txt` or `Abell21.txt`. Write one `Label: value` per line, up to about 15 lines:
 
