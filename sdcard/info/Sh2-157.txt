@@ -1,0 +1,13 @@
+Object type: Emission nebula
+Apparent magnitude: Not well defined
+Angular size: ~1°
+Distance: ~11,000 light-years
+Constellation: Cassiopeia
+Best season: Autumn
+Best viewing conditions: Very dark skies, no Moon
+Naked-eye visibility: Not visible
+Binocular suitability: Not visible
+Telescope suitability: Very faint, use filter
+Difficulty: Very hard
+Recommended equipment: Camera with filter
+FIND: About 1.9 deg south-southwest of M52

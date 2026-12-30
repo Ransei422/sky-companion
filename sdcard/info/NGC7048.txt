@@ -1,0 +1,13 @@
+Object type: Planetary nebula
+Apparent magnitude: 12.1
+Angular size: ~1'
+Distance: ~5,000 light-years
+Constellation: Cygnus
+Best season: Summer to autumn
+Best viewing conditions: Dark skies, steady air
+Naked-eye visibility: Not visible
+Binocular suitability: Not visible
+Telescope suitability: Faint pale disc
+Difficulty: Hard
+Recommended equipment: 8 inch+ and OIII filter
+FIND: About 3.5 deg west of Rho Cygni

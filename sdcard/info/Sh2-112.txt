@@ -1,0 +1,13 @@
+Object type: Emission nebula
+Apparent magnitude: Not well defined
+Angular size: ~15'
+Distance: ~5,600 light-years
+Constellation: Cygnus
+Best season: Summer to autumn
+Best viewing conditions: Very dark skies, no Moon
+Naked-eye visibility: Not visible
+Binocular suitability: Not visible
+Telescope suitability: Very faint, use filter
+Difficulty: Very hard
+Recommended equipment: Camera with filter
+FIND: About 1.4 deg west-northwest of Deneb
