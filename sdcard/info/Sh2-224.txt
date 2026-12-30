@@ -1,0 +1,13 @@
+Object type: Supernova remnant
+Apparent magnitude: Not well defined
+Angular size: ~55' x 35'
+Distance: ~15,000 ly (uncertain)
+Constellation: Auriga
+Best season: Winter (Dec-Jan)
+Best viewing conditions: Very dark skies, no Moon
+Naked-eye visibility: Not visible
+Binocular suitability: Not visible
+Telescope suitability: Practically invisible
+Difficulty: Very hard
+Recommended equipment: Camera with H-alpha filter
+FIND: About 3.6 deg south-southeast of Capella

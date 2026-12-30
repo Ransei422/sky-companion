@@ -1,0 +1,13 @@
+Object type: Emission/reflection nebula
+Apparent magnitude: Not well defined
+Angular size: ~10' x 3'
+Distance: ~550 light-years
+Constellation: Cassiopeia
+Best season: Autumn (Oct-Dec)
+Best viewing conditions: Very dark skies, no Moon
+Naked-eye visibility: Not visible
+Binocular suitability: Not visible
+Telescope suitability: Very faint, star glare
+Difficulty: Very hard
+Recommended equipment: Telescope with camera
+FIND: 0.4 deg east-northeast of Gamma Cas

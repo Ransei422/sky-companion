@@ -1,0 +1,13 @@
+Object type: Emission nebula + cluster
+Apparent magnitude: Not well defined
+Angular size: ~20'
+Distance: ~7,500 light-years
+Constellation: Cassiopeia
+Best season: Autumn (Oct-Dec)
+Best viewing conditions: Very dark skies, no Moon
+Naked-eye visibility: Not visible
+Binocular suitability: Not visible
+Telescope suitability: Stars yes, gas very faint
+Difficulty: Hard
+Recommended equipment: Camera with filter
+FIND: About 5.5 deg north of Caph (Beta Cas)
