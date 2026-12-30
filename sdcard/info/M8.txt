@@ -1,0 +1,13 @@
+Object type: Emission nebula + cluster
+Apparent magnitude: 6.0
+Angular size: ~90' x 40'
+Distance: ~4,100 light-years
+Constellation: Sagittarius
+Best season: Summer (August)
+Best viewing conditions: Dark skies, clear south
+Naked-eye visibility: Hazy patch
+Binocular suitability: Excellent
+Telescope suitability: Excellent with UHC filter
+Difficulty: Easy
+Recommended equipment: Binoculars or telescope
+FIND: About 5.5° west of Kaus Borealis

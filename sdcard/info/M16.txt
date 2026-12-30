@@ -1,0 +1,13 @@
+Object type: Emission nebula + cluster
+Apparent magnitude: 6.0
+Angular size: ~35' x 28'
+Distance: ~5,700 light-years
+Constellation: Serpens
+Best season: Summer (August)
+Best viewing conditions: Dark skies, clear south
+Naked-eye visibility: Very hard, dark sites
+Binocular suitability: Cluster, faint glow
+Telescope suitability: Pillars need 8 inch+
+Difficulty: Moderate
+Recommended equipment: 6 inch+ with UHC filter
+FIND: About 2.5° north of M17

@@ -1,0 +1,13 @@
+Object type: Planetary nebula
+Apparent magnitude: ~10.9
+Angular size: ~4'
+Distance: ~1,600 light-years
+Constellation: Cetus
+Best season: Autumn (November)
+Best viewing conditions: Dark skies
+Naked-eye visibility: Not visible
+Binocular suitability: Not visible
+Telescope suitability: Good with O-III filter
+Difficulty: Moderate
+Recommended equipment: 6 inch+ with O-III filter
+FIND: About 6° north of Diphda (Beta Ceti)

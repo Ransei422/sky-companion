@@ -1,0 +1,13 @@
+Object type: Emission + reflection neb.
+Apparent magnitude: 6.3
+Angular size: ~28'
+Distance: ~4,100 light-years
+Constellation: Sagittarius
+Best season: Summer (August)
+Best viewing conditions: Dark skies, clear south
+Naked-eye visibility: Not visible
+Binocular suitability: Small faint patch
+Telescope suitability: Dark lanes at 6 inch+
+Difficulty: Moderate
+Recommended equipment: 6 inch+ telescope
+FIND: About 1.5° north-northwest of M8

@@ -1,0 +1,13 @@
+Object type: Planetary nebula
+Apparent magnitude: 8.8
+Angular size: ~27" x 24"
+Distance: ~4,000 ly (uncertain)
+Constellation: Cygnus
+Best season: Autumn (September)
+Best viewing conditions: Steady skies
+Naked-eye visibility: Not visible
+Binocular suitability: Looks like a star
+Telescope suitability: Blinks at 100x+
+Difficulty: Easy
+Recommended equipment: 4 inch+ telescope
+FIND: About 1.3° east of Theta Cygni

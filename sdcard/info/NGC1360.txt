@@ -1,0 +1,13 @@
+Object type: Planetary nebula
+Apparent magnitude: 9.4
+Angular size: ~6' x 4.5'
+Distance: ~1,200 ly (uncertain)
+Constellation: Fornax
+Best season: Winter (December)
+Best viewing conditions: Dark skies, clear south
+Naked-eye visibility: Not visible
+Binocular suitability: Faint spot at best
+Telescope suitability: Good with O-III filter
+Difficulty: Moderate
+Recommended equipment: 6 inch+ with O-III filter
+FIND: About 5.5° northeast of Alpha Fornacis
