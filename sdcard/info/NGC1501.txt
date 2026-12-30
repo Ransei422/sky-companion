@@ -1,0 +1,13 @@
+Object type: Planetary nebula
+Apparent magnitude: ~11.5
+Angular size: ~0.9'
+Distance: ~4,000 light-years
+Constellation: Camelopardalis
+Best season: Winter (Northern Hemisphere)
+Best viewing conditions: Steady skies
+Naked-eye visibility: Not visible
+Binocular suitability: Not visible
+Telescope suitability: Good at 150x, blue disk
+Difficulty: Moderate
+Recommended equipment: 6 inch+ telescope
+FIND: 1.4° south of cluster NGC1502
