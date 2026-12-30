@@ -1,0 +1,13 @@
+Object type: Planetary nebula
+Apparent magnitude: ~10.5
+Angular size: ~2.2'
+Distance: ~1,500 light-years
+Constellation: Taurus
+Best season: Winter (December)
+Best viewing conditions: Dark, steady skies
+Naked-eye visibility: Not visible
+Binocular suitability: Looks like a star
+Telescope suitability: Glow with O-III filter
+Difficulty: Moderate
+Recommended equipment: 6 inch+ with O-III filter
+FIND: 3.5° east-southeast of Zeta Persei

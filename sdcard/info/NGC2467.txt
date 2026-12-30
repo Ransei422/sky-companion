@@ -1,0 +1,13 @@
+Object type: Emission nebula
+Apparent magnitude: ~7.1
+Angular size: ~16'
+Distance: ~13,000 light-years
+Constellation: Puppis
+Best season: Winter (Northern Hemisphere)
+Best viewing conditions: Clear southern horizon
+Naked-eye visibility: Not visible
+Binocular suitability: Small faint patch
+Telescope suitability: Good with UHC filter
+Difficulty: Moderate
+Recommended equipment: 6 inch+ with UHC filter
+FIND: Under 2° south-southeast of Xi Puppis
