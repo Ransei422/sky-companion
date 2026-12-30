@@ -1,0 +1,13 @@
+Object type: Emission nebula + cluster
+Apparent magnitude: Not well defined
+Angular size: ~40' x 30'
+Distance: ~6,000 light-years
+Constellation: Vulpecula
+Best season: Summer (Aug-Sep)
+Best viewing conditions: Very dark skies, no Moon
+Naked-eye visibility: Not visible
+Binocular suitability: Only the cluster
+Telescope suitability: Gas very faint
+Difficulty: Hard
+Recommended equipment: Camera with filter
+FIND: About 3.5 deg east-southeast of Anser
