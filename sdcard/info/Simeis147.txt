@@ -1,0 +1,13 @@
+Object type: Supernova remnant
+Apparent magnitude: Not well defined
+Angular size: ~3°
+Distance: ~3,000 light-years
+Constellation: Taurus
+Best season: Winter (Dec-Jan)
+Best viewing conditions: Very dark skies, no Moon
+Naked-eye visibility: Not visible
+Binocular suitability: Not visible
+Telescope suitability: Almost impossible by eye
+Difficulty: Very hard
+Recommended equipment: Camera with H-alpha filter
+FIND: About 3 deg east-southeast of Elnath (Beta Tau)

@@ -1,0 +1,13 @@
+Object type: Wolf-Rayet bubble
+Apparent magnitude: Not well defined
+Angular size: ~40'
+Distance: ~5,000 light-years
+Constellation: Canis Major
+Best season: Winter (Jan-Feb)
+Best viewing conditions: Dark sky, clear south
+Naked-eye visibility: Not visible
+Binocular suitability: Not visible
+Telescope suitability: Very faint, OIII filter
+Difficulty: Very hard
+Recommended equipment: Camera with OIII filter
+FIND: Just north of Omicron-1 Canis Majoris
