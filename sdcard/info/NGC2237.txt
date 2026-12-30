@@ -1,0 +1,13 @@
+Object type: Emission nebula + cluster
+Apparent magnitude: 4.8 (central cluster)
+Angular size: ~80' x 60'
+Distance: ~5,000 light-years
+Constellation: Monoceros
+Best season: Winter (Northern Hemisphere)
+Best viewing conditions: Very dark, moonless skies
+Naked-eye visibility: Cluster only, faint
+Binocular suitability: Cluster good, gas faint
+Telescope suitability: Good with a filter
+Difficulty: Moderate
+Recommended equipment: Wide-field scope, UHC filter
+FIND: a third of the way from Betelgeuse to Procyon.
